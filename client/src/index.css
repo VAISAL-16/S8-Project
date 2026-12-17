@@ -1,0 +1,59 @@
+:root {
+  --forest: #1f433b;
+  --panel-ink: #f4f3e7;
+  --paper: #f5f6ef;
+  --ink: #1b302a;
+  --muted: #78857e;
+  --olive: #657f64;
+  --citron: #d4dd84;
+  --coral: #e97848;
+  --display: Georgia, 'Times New Roman', serif;
+  --sans: 'Aptos', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --mono: 'Cascadia Mono', Consolas, monospace;
+
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  letter-spacing: 0;
+}
+
+::selection {
+  color: #fffdf5;
+  background: #456b5b;
+}
+
+.route-loading {
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 12px;
+}
