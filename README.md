@@ -1,4 +1,4 @@
-# Healthcare Accessibility GIS
+# S8-Project: Healthcare Accessibility GIS
 
 A MERN and TypeScript application for mapping public healthcare facilities and analyzing healthcare accessibility.
 
